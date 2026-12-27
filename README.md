@@ -16,20 +16,7 @@ Inspired by sky lantern festivals such as Yi Peng in Thailand, where people rele
 HTML5 Canvas and plain JavaScript, no dependencies. Developed with AI assistance (Claude).
 
 ## Architecture
-Everything is in `index.html`: input, `update` (rules), `draw` (rendering) and the main loop.
+Everything is in index.html: input, update (rules), draw (rendering) and the main loop.
 
 ## Run
-Open `index.html` in a modern browser, or host it on GitHub Pages.
-
-## Play online
-https://alhatshrawani-developer.github.io/lantern-sky/
-
-## Screenshots
-![Gameplay 1](shot1.png)
-![Gameplay 2](shot2.png)
-
-## Credits
-All graphics are drawn in code. No external assets. Built with AI assistance (Claude).
-
-## Credits
-All graphics are drawn in code. No external assets.
+Open index.html in a modern browser, or host it on GitHub Pages.
