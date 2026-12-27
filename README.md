@@ -20,3 +20,13 @@ Everything is in index.html: input, update (rules), draw (rendering) and the mai
 
 ## Run
 Open index.html in a modern browser, or host it on GitHub Pages.
+
+## Play online
+https://alhatshrawani-developer.github.io/lantern-sky/
+
+## Screenshots
+![Gameplay 1](shot1.png)
+![Gameplay 2](shot2.png)
+
+## Credits
+All graphics are drawn in code. No external assets. Built with AI assistance (Claude).
