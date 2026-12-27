@@ -20,6 +20,7 @@ Everything is in `index.html`: input, `update` (rules), `draw` (rendering) and t
 
 ## Run
 Open `index.html` in a modern browser, or host it on GitHub Pages.
+
 ## Play online
 https://alhatshrawani-developer.github.io/lantern-sky/
 
@@ -29,9 +30,6 @@ https://alhatshrawani-developer.github.io/lantern-sky/
 
 ## Credits
 All graphics are drawn in code. No external assets. Built with AI assistance (Claude).
-
-## Screenshots
-_Add screenshots and link them here._
 
 ## Credits
 All graphics are drawn in code. No external assets.
